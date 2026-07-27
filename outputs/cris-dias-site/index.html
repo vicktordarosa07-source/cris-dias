@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cris Dias | Estética e Beleza</title>
+    <meta
+      name="description"
+      content="Site funcional para atendimento de estética e beleza com serviços, localização, agenda e contato rápido."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <span class="brand-mark">CD</span>
+        <span>
+          <strong>Cris Dias</strong>
+          <small>Estética e Beleza</small>
+        </span>
+      </a>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="menu">
+        Menu
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#localizacao">Localização</a>
+        <a class="cta-link" href="#contato">Agendar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Atendimento com cuidado, técnica e elegância</p>
+          <h1>Realce sua beleza com um atendimento acolhedor e profissional.</h1>
+          <p class="lead">
+            Uma experiência completa em estética, limpeza de pele, design de sobrancelhas,
+            cuidados faciais e bem-estar, com foco em resultado e conforto.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contato">Quero agendar</a>
+            <a class="button secondary" href="#servicos">Ver serviços</a>
+          </div>
+          <ul class="hero-points">
+            <li>Atendimento personalizado</li>
+            <li>Ambiente confortável</li>
+            <li>Agendamento rápido</li>
+          </ul>
+        </div>
+
+        <div class="hero-panel reveal">
+          <div class="portrait-card">
+            <div class="portrait-glow"></div>
+            <img
+              class="portrait-image"
+              src="./cris-dias-hero.png"
+              alt="Cris Dias com luvas rosas em fundo rosa"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-section reveal" id="servicos">
+        <div class="section-heading">
+          <p class="eyebrow">Serviços</p>
+          <h2>O que você encontra aqui</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <h3>Limpeza de pele</h3>
+            <p>Tratamentos para renovação, viço e saúde da pele.</p>
+          </article>
+          <article class="service-card">
+            <h3>Sobrancelhas</h3>
+            <p>Design, alinhamento e acabamento natural para o rosto.</p>
+          </article>
+          <article class="service-card">
+            <h3>Cuidados faciais</h3>
+            <p>Protocolos de hidratação e revitalização com orientação profissional.</p>
+          </article>
+          <article class="service-card">
+            <h3>Pacotes especiais</h3>
+            <p>Combinações de serviços para datas especiais e manutenção da rotina.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section reveal" id="sobre">
+        <div>
+          <p class="eyebrow">Sobre</p>
+          <h2>Uma apresentação simples, bonita e funcional.</h2>
+        </div>
+        <p>
+          O site foi reconstruído a partir do material enviado, com foco em navegabilidade,
+          responsividade e clareza. Os botões funcionam, as âncoras navegam entre as seções e a
+          página foi pensada para celular e desktop.
+        </p>
+      </section>
+
+      <section class="gallery-section reveal" id="galeria">
+        <div class="section-heading">
+          <p class="eyebrow">Galeria</p>
+          <h2>Ambiente e atendimento</h2>
+        </div>
+        <div class="gallery">
+          <div class="gallery-tile tall photo-tile photo-tile-tall">
+            <img
+              src="./espaco-acolhedor-2.png"
+              alt="Close no rosto com extensão de cílios e design de sobrancelhas"
+            />
+            <span>Sobrancelhas em destaque</span>
+          </div>
+          <div class="gallery-tile photo-tile photo-tile-soft">
+            <img
+              src="./detalhe-atendimento-2.png"
+              alt="Close em lábios, nariz e pele com acabamento de atendimento estético"
+            />
+            <span>Lábios e pele</span>
+          </div>
+          <div class="gallery-tile photo-tile photo-tile-ambient">
+            <img
+              src="./space-acolhedor.png"
+              alt="Ambiente acolhedor da sala de atendimento"
+            />
+            <span>Sala completa</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section reveal" id="localizacao">
+        <div class="info-box schedule">
+          <p class="eyebrow">Horário</p>
+          <h2>Atendimento mediante agendamento</h2>
+          <ul>
+            <li>Segunda a sexta: 9h às 18h</li>
+            <li>Sábado: 9h às 13h</li>
+            <li>Domingo: fechado</li>
+          </ul>
+        </div>
+        <div class="info-box map">
+          <p class="eyebrow">Localização</p>
+          <p class="address-line" style="font-family: Inter, sans-serif; font-size: 1rem; line-height: 1.7; color: #6f5d57; font-weight: 500; margin: 10px 0 8px;">
+            R. Curió - Serraria, São José - SC, 88115-500.
+          </p>
+          <p>Localização atual do atendimento para acesso rápido e preciso.</p>
+          <a class="button secondary full" href="https://www.google.com/maps" target="_blank" rel="noreferrer">
+            Abrir no Google Maps
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section reveal" id="contato">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2>Fale agora e agende seu horário.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" id="whatsappLink" href="#" target="_blank" rel="noreferrer">
+            Chamar no WhatsApp
+          </a>
+          <a class="button secondary" id="phoneLink" href="#">Ligar agora</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
